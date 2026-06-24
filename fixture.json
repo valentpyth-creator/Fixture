@@ -1,0 +1,16 @@
+{
+  "partidos": [
+    {
+      "id": 1,
+      "grupo": "A",
+      "fecha": "2026-06-11",
+      "hora": "20:00",
+      "local": "México",
+      "visitante": "Canadá",
+      "goles_local": 0,
+      "goles_visitante": 0,
+      "estadio": "Estadio Azteca",
+      "ciudad": "Ciudad de México"
+    }
+  ]
+}
